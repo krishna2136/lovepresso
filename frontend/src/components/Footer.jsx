@@ -19,28 +19,25 @@ const Footer = () => {
         {/* Social Links */}
         <div className="flex justify-center gap-6 mb-8">
           <a 
-            href="#" 
+            href="https://www.instagram.com/lovepresso.coffee/" 
+            target="_blank"
+            rel="noopener noreferrer"
             className="w-12 h-12 bg-warm-sage/20 rounded-full flex items-center justify-center hover:bg-warm-sage transition-all duration-300 group"
             aria-label="Instagram"
           >
             <Instagram className="w-5 h-5 text-warm-sage group-hover:text-cream-white transition-colors duration-300" />
           </a>
           <a 
-            href="#" 
+            href="https://in.linkedin.com/company/lovepresso" 
+            target="_blank"
+            rel="noopener noreferrer"
             className="w-12 h-12 bg-warm-sage/20 rounded-full flex items-center justify-center hover:bg-warm-sage transition-all duration-300 group"
-            aria-label="Facebook"
+            aria-label="LinkedIn"
           >
             <Facebook className="w-5 h-5 text-warm-sage group-hover:text-cream-white transition-colors duration-300" />
           </a>
           <a 
-            href="#" 
-            className="w-12 h-12 bg-warm-sage/20 rounded-full flex items-center justify-center hover:bg-warm-sage transition-all duration-300 group"
-            aria-label="Twitter"
-          >
-            <Twitter className="w-5 h-5 text-warm-sage group-hover:text-cream-white transition-colors duration-300" />
-          </a>
-          <a 
-            href="#" 
+            href="mailto:hello@lovepresso.in" 
             className="w-12 h-12 bg-warm-sage/20 rounded-full flex items-center justify-center hover:bg-warm-sage transition-all duration-300 group"
             aria-label="Email"
           >
