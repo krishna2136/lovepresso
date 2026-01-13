@@ -4,21 +4,20 @@
 
 body {
     margin: 0;
-    font-family:
-        -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen",
-        "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue",
-        sans-serif;
+    font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+        "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+        "Helvetica Neue", sans-serif;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-    font-family:
-        source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+    font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+        monospace;
 }
 
 @layer base {
-    :root {
+  :root {
         --background: 0 0% 100%;
         --foreground: 0 0% 3.9%;
         --card: 0 0% 100%;
@@ -44,8 +43,17 @@ code {
         --chart-4: 43 74% 66%;
         --chart-5: 27 87% 67%;
         --radius: 0.5rem;
+        
+        /* Lovepresso Custom Colors */
+        --warm-sage: 30 22% 69%;
+        --soft-taupe: 33 26% 76%;
+        --rich-chocolate: 25 30% 32%;
+        --charcoal: 0 0% 17%;
+        --cream-white: 40 33% 98%;
+        --soft-gray: 30 13% 95%;
+        --warm-gray: 30 13% 52%;
     }
-    .dark {
+  .dark {
         --background: 0 0% 3.9%;
         --foreground: 0 0% 98%;
         --card: 0 0% 3.9%;
@@ -74,42 +82,66 @@ code {
 }
 
 @layer base {
-    * {
-        @apply border-border;
+  * {
+    @apply border-border;
     }
-    body {
-        @apply bg-background text-foreground;
+  body {
+    @apply bg-background text-foreground;
     }
 }
 
-@layer base {
-    [data-debug-wrapper="true"] {
-        display: contents !important;
-    }
-
-    [data-debug-wrapper="true"] > * {
-        margin-left: inherit;
-        margin-right: inherit;
-        margin-top: inherit;
-        margin-bottom: inherit;
-        padding-left: inherit;
-        padding-right: inherit;
-        padding-top: inherit;
-        padding-bottom: inherit;
-        column-gap: inherit;
-        row-gap: inherit;
-        gap: inherit;
-        border-left-width: inherit;
-        border-right-width: inherit;
-        border-top-width: inherit;
-        border-bottom-width: inherit;
-        border-left-style: inherit;
-        border-right-style: inherit;
-        border-top-style: inherit;
-        border-bottom-style: inherit;
-        border-left-color: inherit;
-        border-right-color: inherit;
-        border-top-color: inherit;
-        border-bottom-color: inherit;
-    }
+@layer utilities {
+  .bg-warm-sage {
+    background-color: hsl(var(--warm-sage));
+  }
+  .bg-soft-taupe {
+    background-color: hsl(var(--soft-taupe));
+  }
+  .bg-rich-chocolate {
+    background-color: hsl(var(--rich-chocolate));
+  }
+  .bg-charcoal {
+    background-color: hsl(var(--charcoal));
+  }
+  .bg-cream-white {
+    background-color: hsl(var(--cream-white));
+  }
+  .bg-soft-gray {
+    background-color: hsl(var(--soft-gray));
+  }
+  .bg-warm-gray {
+    background-color: hsl(var(--warm-gray));
+  }
+  
+  .text-warm-sage {
+    color: hsl(var(--warm-sage));
+  }
+  .text-soft-taupe {
+    color: hsl(var(--soft-taupe));
+  }
+  .text-rich-chocolate {
+    color: hsl(var(--rich-chocolate));
+  }
+  .text-charcoal {
+    color: hsl(var(--charcoal));
+  }
+  .text-cream-white {
+    color: hsl(var(--cream-white));
+  }
+  .text-soft-gray {
+    color: hsl(var(--soft-gray));
+  }
+  .text-warm-gray {
+    color: hsl(var(--warm-gray));
+  }
+  
+  .border-warm-sage {
+    border-color: hsl(var(--warm-sage));
+  }
+  .border-soft-taupe {
+    border-color: hsl(var(--soft-taupe));
+  }
+  .border-rich-chocolate {
+    border-color: hsl(var(--rich-chocolate));
+  }
 }
