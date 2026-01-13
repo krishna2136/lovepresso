@@ -34,7 +34,7 @@ const Footer = () => {
             className="w-12 h-12 bg-warm-sage/20 rounded-full flex items-center justify-center hover:bg-warm-sage transition-all duration-300 group"
             aria-label="LinkedIn"
           >
-            <Facebook className="w-5 h-5 text-warm-sage group-hover:text-cream-white transition-colors duration-300" />
+            <Linkedin className="w-5 h-5 text-warm-sage group-hover:text-cream-white transition-colors duration-300" />
           </a>
           <a 
             href="mailto:hello@lovepresso.in" 
