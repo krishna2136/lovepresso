@@ -104,6 +104,22 @@ const ComingSoon = () => {
               Be the first to know when we launch
             </p>
           </div>
+
+          {/* Order Now CTA */}
+          <div className="mt-12 animate-fade-in-delay-5">
+            <p className="text-warm-gray font-montserrat-light mb-4 text-sm">
+              Or start your ritual today
+            </p>
+            <a
+              href="https://lovepresso.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 px-8 py-3 bg-rich-chocolate hover:bg-rich-chocolate/90 text-cream-white font-montserrat-medium tracking-wide uppercase transition-all duration-300 rounded-lg shadow-lg hover:shadow-xl hover:scale-105"
+            >
+              <Coffee className="w-5 h-5" />
+              Begin Your Ritual
+            </a>
+          </div>
         </div>
       </section>
 
