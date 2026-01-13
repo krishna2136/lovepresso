@@ -161,6 +161,45 @@ const ComingSoon = () => {
         </div>
       </section>
 
+      {/* Ritual CTA Section */}
+      <section className="py-32 px-4 bg-cream-white relative overflow-hidden">
+        <div className="absolute inset-0">
+          <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-warm-sage/5 rounded-full blur-3xl"></div>
+        </div>
+        
+        <div className="max-w-4xl mx-auto text-center relative z-10">
+          <div className="mb-8">
+            <Coffee className="w-16 h-16 text-rich-chocolate mx-auto mb-6 opacity-80" />
+          </div>
+          
+          <h2 className="text-4xl md:text-6xl font-seasons-light text-charcoal mb-6 leading-tight">
+            Ready to Make Coffee<br className="hidden md:block" /> Your Ritual?
+          </h2>
+          
+          <p className="text-xl md:text-2xl text-warm-gray font-montserrat-light mb-4 max-w-2xl mx-auto">
+            Your 7 AM moment awaits
+          </p>
+          
+          <p className="text-base text-warm-gray font-montserrat-light mb-12">
+            Order 100% Pure Arabica Coffee • Small Batch Roasted with Love
+          </p>
+          
+          <a
+            href="https://lovepresso.in"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-3 px-12 py-5 bg-rich-chocolate hover:bg-rich-chocolate/90 text-cream-white font-montserrat-medium text-lg tracking-wide uppercase transition-all duration-300 rounded-lg shadow-2xl hover:shadow-3xl hover:scale-105 group"
+          >
+            <Coffee className="w-6 h-6 group-hover:rotate-12 transition-transform duration-300" />
+            Begin Your Ritual
+          </a>
+          
+          <p className="text-sm text-warm-gray font-montserrat-light mt-8">
+            Free shipping on orders over ₹500
+          </p>
+        </div>
+      </section>
+
       {/* Product Highlights Section */}
       <section className="py-24 px-4 bg-cream-white">
         <div className="max-w-6xl mx-auto">
